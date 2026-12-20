@@ -25,7 +25,7 @@ provider, subject to the data-use authorization. Requests should explain the
 intended use and will be reviewed by the data provider. A data-use agreement
 may be required.
 
-The proposed statement for the manuscript is:
+The manuscript Data availability statement is:
 
 > The regional hydro-wind-solar meteorological resource dataset is a commercial
 > custom non-public dataset provided by WEATTECH (Beijing) Technology Co., Ltd.
