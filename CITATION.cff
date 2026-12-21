@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the associated manuscript."
+repository-code: "https://github.com/PangYingxin-max/qinghai-hydro-wind-solar-dispatch"
 title: "Network-aware multi-zone dispatch of hydro-wind-solar-storage systems with reconstructed and labelled wind-PV availability: a Qinghai case study"
 authors:
   - family-names: Pang

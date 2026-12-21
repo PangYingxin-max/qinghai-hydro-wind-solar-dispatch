@@ -34,7 +34,8 @@ The manuscript Data availability statement is:
 > hourly availability, capacity ledgers, case definitions and case results, are
 > not publicly redistributed and are available from the corresponding author
 > and the data provider subject to the data-use authorization. The optimisation
-> code is available in the accompanying code repository. The raw dispatch
+> code is available at <https://github.com/PangYingxin-max/qinghai-hydro-wind-solar-dispatch>.
+> The raw dispatch
 > ledgers are available from the data provider subject to permission. The
 > public paired wind/PV data and the hydropower asset dataset are available at
 > the DOIs cited in the text.

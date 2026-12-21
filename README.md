@@ -1,5 +1,7 @@
 # Qinghai hydro-wind-solar-storage dispatch: code and documentation
 
+Repository: <https://github.com/PangYingxin-max/qinghai-hydro-wind-solar-dispatch>
+
 Code and documentation for the manuscript:
 
 > Network-aware multi-zone dispatch of hydro-wind-solar-storage systems with
